@@ -1,0 +1,279 @@
+$date
+	Thu Aug 13 12:44:12 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_fp_compare $end
+$var wire 1 ! lt $end
+$var wire 1 " gt $end
+$var wire 1 # eq $end
+$var reg 8 $ fp_a [7:0] $end
+$var reg 8 % fp_b [7:0] $end
+$scope module uut $end
+$var wire 1 # eq $end
+$var wire 8 & fp_a [7:0] $end
+$var wire 8 ' fp_b [7:0] $end
+$var wire 1 " gt $end
+$var wire 1 ! lt $end
+$var wire 1 ( zero_b $end
+$var wire 1 ) zero_a $end
+$var wire 1 * sign_b $end
+$var wire 1 + sign_a $end
+$var wire 5 , mant_b [4:0] $end
+$var wire 5 - mant_a [4:0] $end
+$var wire 3 . exp_b [2:0] $end
+$var wire 3 / exp_a [2:0] $end
+$var reg 1 0 eq_r $end
+$var reg 1 1 gt_r $end
+$var reg 1 2 lt_r $end
+$scope module ext_a $end
+$var wire 8 3 fp [7:0] $end
+$var wire 1 + sign $end
+$var wire 5 4 mantissa [4:0] $end
+$var wire 1 ) is_zero $end
+$var wire 3 5 exponent [2:0] $end
+$upscope $end
+$scope module ext_b $end
+$var wire 8 6 fp [7:0] $end
+$var wire 1 * sign $end
+$var wire 5 7 mantissa [4:0] $end
+$var wire 1 ( is_zero $end
+$var wire 3 8 exponent [2:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b11 8
+b10000 7
+b110000 6
+b11 5
+b10000 4
+b110000 3
+02
+01
+10
+b11 /
+b11 .
+b10000 -
+b10000 ,
+0+
+0*
+0)
+0(
+b110000 '
+b110000 &
+b110000 %
+b110000 $
+1#
+0"
+0!
+$end
+#10000
+1"
+11
+0#
+00
+b100 /
+b100 5
+b1000000 $
+b1000000 &
+b1000000 3
+#20000
+1!
+12
+0"
+01
+b100 .
+b100 8
+b11 /
+b11 5
+b1000000 %
+b1000000 '
+b1000000 6
+b110000 $
+b110000 &
+b110000 3
+#30000
+1!
+12
+b11 .
+b11 8
+1+
+b110000 %
+b110000 '
+b110000 6
+b10110000 $
+b10110000 &
+b10110000 3
+#40000
+1"
+11
+0!
+02
+1*
+0+
+b10110000 %
+b10110000 '
+b10110000 6
+b110000 $
+b110000 &
+b110000 3
+#50000
+1!
+12
+0"
+01
+1+
+b100 /
+b100 5
+b11000000 $
+b11000000 &
+b11000000 3
+#60000
+1"
+11
+0!
+02
+b100 .
+b100 8
+b11 /
+b11 5
+b11000000 %
+b11000000 '
+b11000000 6
+b10110000 $
+b10110000 &
+b10110000 3
+#70000
+b0 ,
+b0 7
+b0 -
+b0 4
+1#
+10
+0"
+01
+0*
+b0 .
+b0 8
+1(
+0+
+b0 /
+b0 5
+1)
+b0 %
+b0 '
+b0 6
+b0 $
+b0 &
+b0 3
+#80000
+b10000 ,
+b10000 7
+1!
+12
+0#
+00
+b11 .
+b11 8
+0(
+b110000 %
+b110000 '
+b110000 6
+#90000
+b0 ,
+b0 7
+b10000 -
+b10000 4
+1"
+11
+0!
+02
+b0 .
+b0 8
+1(
+b11 /
+b11 5
+0)
+b0 %
+b0 '
+b0 6
+b110000 $
+b110000 &
+b110000 3
+#100000
+1!
+12
+0"
+01
+1+
+b10110000 $
+b10110000 &
+b10110000 3
+#110000
+b10000 ,
+b10000 7
+1"
+11
+0!
+02
+b11000 -
+b11000 4
+b11 .
+b11 8
+0(
+0+
+b110000 %
+b110000 '
+b110000 6
+b111000 $
+b111000 &
+b111000 3
+#120000
+1"
+11
+b11111 -
+b11111 4
+b1 .
+b1 8
+b111 /
+b111 5
+b10000 %
+b10000 '
+b10000 6
+b1111111 $
+b1111111 &
+b1111111 3
+#130000
+1#
+10
+b11000 ,
+b11000 7
+0!
+02
+0"
+01
+b11000 -
+b11000 4
+1*
+b11 .
+b11 8
+1+
+b11 /
+b11 5
+b10111000 %
+b10111000 '
+b10111000 6
+b10111000 $
+b10111000 &
+b10111000 3
+#140000

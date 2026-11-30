@@ -1,0 +1,88 @@
+$date
+	Mon Aug 10 16:55:48 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_fp_assemble $end
+$var wire 8 ! fp [7:0] $end
+$var reg 3 " exponent [2:0] $end
+$var reg 5 # mantissa [4:0] $end
+$var reg 1 $ sign $end
+$scope module uut $end
+$var wire 3 % exponent [2:0] $end
+$var wire 5 & mantissa [4:0] $end
+$var wire 1 $ sign $end
+$var wire 8 ' fp [7:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b110000 '
+b10000 &
+b11 %
+0$
+b10000 #
+b11 "
+b110000 !
+$end
+#10000
+b1000000 !
+b1000000 '
+b100 "
+b100 %
+#20000
+b111000 !
+b111000 '
+b11000 #
+b11000 &
+b11 "
+b11 %
+#30000
+b1001000 !
+b1001000 '
+b100 "
+b100 %
+#40000
+b10110000 !
+b10110000 '
+b10000 #
+b10000 &
+b11 "
+b11 %
+1$
+#50000
+b1010100 !
+b1010100 '
+b10100 #
+b10100 &
+b101 "
+b101 %
+0$
+#60000
+b0 !
+b0 '
+b0 #
+b0 &
+b0 "
+b0 %
+#70000
+b10000000 !
+b10000000 '
+1$
+#80000
+b1111111 !
+b1111111 '
+b11111 #
+b11111 &
+b111 "
+b111 %
+0$
+#90000

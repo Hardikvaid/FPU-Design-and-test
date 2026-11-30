@@ -1,0 +1,350 @@
+$date
+	Thu Aug 13 12:44:03 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_fp_multiplier $end
+$var wire 1 ! overflow $end
+$var wire 8 " fp_result [7:0] $end
+$var reg 8 # fp_a [7:0] $end
+$var reg 8 $ fp_b [7:0] $end
+$scope module uut $end
+$var wire 8 % fp_a [7:0] $end
+$var wire 8 & fp_b [7:0] $end
+$var wire 1 ! overflow $end
+$var wire 1 ' result_sign $end
+$var wire 1 ( zero_b $end
+$var wire 1 ) zero_a $end
+$var wire 1 * sign_b $end
+$var wire 1 + sign_a $end
+$var wire 10 , product [9:0] $end
+$var wire 1 - prod_shift $end
+$var wire 5 . mant_b [4:0] $end
+$var wire 5 / mant_a [4:0] $end
+$var wire 8 0 fp_result [7:0] $end
+$var wire 1 1 final_sign $end
+$var wire 4 2 exp_sum [3:0] $end
+$var wire 4 3 exp_result [3:0] $end
+$var wire 3 4 exp_b [2:0] $end
+$var wire 4 5 exp_adjusted [3:0] $end
+$var wire 3 6 exp_a [2:0] $end
+$var reg 3 7 norm_exp [2:0] $end
+$var reg 5 8 norm_mant [4:0] $end
+$var reg 1 9 ovf $end
+$scope module asm $end
+$var wire 3 : exponent [2:0] $end
+$var wire 5 ; mantissa [4:0] $end
+$var wire 1 1 sign $end
+$var wire 8 < fp [7:0] $end
+$upscope $end
+$scope module ext_a $end
+$var wire 8 = fp [7:0] $end
+$var wire 1 + sign $end
+$var wire 5 > mantissa [4:0] $end
+$var wire 1 ) is_zero $end
+$var wire 3 ? exponent [2:0] $end
+$upscope $end
+$scope module ext_b $end
+$var wire 8 @ fp [7:0] $end
+$var wire 1 * sign $end
+$var wire 5 A mantissa [4:0] $end
+$var wire 1 ( is_zero $end
+$var wire 3 B exponent [2:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b11 B
+b10000 A
+b110000 @
+b11 ?
+b10000 >
+b110000 =
+b110000 <
+b10000 ;
+b11 :
+09
+b10000 8
+b11 7
+b11 6
+b110 5
+b11 4
+b11 3
+b110 2
+01
+b110000 0
+b10000 /
+b10000 .
+0-
+b100000000 ,
+0+
+0*
+0)
+0(
+0'
+b110000 &
+b110000 %
+b110000 $
+b110000 #
+b110000 "
+0!
+$end
+#10000
+b1011000 "
+b1011000 0
+b1011000 <
+b110000000 ,
+b11000 .
+b11000 A
+b101 7
+b101 :
+b11000 8
+b11000 ;
+b100 4
+b100 B
+b101 3
+b1000 5
+b1000 2
+b100 6
+b100 ?
+b1001000 $
+b1001000 &
+b1001000 @
+b1000000 #
+b1000000 %
+b1000000 =
+#20000
+b1000010 "
+b1000010 0
+b1000010 <
+1-
+b100 7
+b100 :
+b10010 8
+b10010 ;
+b1001000000 ,
+b11000 /
+b11000 >
+b11 4
+b11 B
+b100 3
+b111 5
+b110 2
+b11 6
+b11 ?
+b111000 $
+b111000 &
+b111000 @
+b111000 #
+b111000 %
+b111000 =
+#30000
+b1001000 "
+b1001000 0
+b1001000 <
+0-
+b100 7
+b100 :
+b11000 8
+b11000 ;
+b110000000 ,
+b10000 .
+b10000 A
+b100 3
+b111 5
+b111 2
+b100 4
+b100 B
+b1000000 $
+b1000000 &
+b1000000 @
+#40000
+b11001000 "
+b11001000 0
+b11001000 <
+11
+1'
+1+
+b10111000 #
+b10111000 %
+b10111000 =
+#50000
+01
+b1001000 "
+b1001000 0
+b1001000 <
+0'
+b11000 .
+b11000 A
+b100 7
+b100 :
+b11000 8
+b11000 ;
+b110000000 ,
+b10000 /
+b10000 >
+1*
+b11 4
+b11 B
+b100 3
+b111 5
+b111 2
+b100 6
+b100 ?
+b10111000 $
+b10111000 &
+b10111000 @
+b11000000 #
+b11000000 %
+b11000000 =
+#60000
+b0 "
+b0 0
+b0 <
+b0 ,
+b0 .
+b0 A
+b0 7
+b0 :
+b0 8
+b0 ;
+0*
+b0 4
+b0 B
+1(
+0+
+b10 3
+b101 5
+b101 2
+b101 6
+b101 ?
+b0 $
+b0 &
+b0 @
+b1010000 #
+b1010000 %
+b1010000 =
+#70000
+b11000 .
+b11000 A
+b0 /
+b0 >
+b100 4
+b100 B
+0(
+b1 3
+b100 5
+b100 2
+b0 6
+b0 ?
+1)
+b1001000 $
+b1001000 &
+b1001000 @
+b0 #
+b0 %
+b0 =
+#80000
+b10000 .
+b10000 A
+b100000000 ,
+b10000 /
+b10000 >
+b1 4
+b1 B
+b1111 3
+b10 5
+b10 2
+b1 6
+b1 ?
+0)
+b10000 $
+b10000 &
+b10000 @
+b10000 #
+b10000 %
+b10000 =
+#90000
+b1111111 "
+b1111111 0
+b1111111 <
+1-
+b11111 .
+b11111 A
+b111 7
+b111 :
+b11111 8
+b11111 ;
+1!
+19
+b1111000001 ,
+b11111 /
+b11111 >
+b111 4
+b111 B
+b1100 3
+b1111 5
+b1110 2
+b111 6
+b111 ?
+b1111111 $
+b1111111 &
+b1111111 @
+b1111111 #
+b1111111 %
+b1111111 =
+#100000
+b1010000 "
+b1010000 0
+b1010000 <
+0-
+b10000 .
+b10000 A
+b101 7
+b101 :
+b10000 8
+b10000 ;
+0!
+09
+b100000000 ,
+b10000 /
+b10000 >
+b100 4
+b100 B
+b101 3
+b1000 5
+b1000 2
+b100 6
+b100 ?
+b1000000 $
+b1000000 &
+b1000000 @
+b1000000 #
+b1000000 %
+b1000000 =
+#110000
+b1110000 "
+b1110000 0
+b1110000 <
+b111 7
+b111 :
+b10000 8
+b10000 ;
+b111 3
+b1010 5
+b1010 2
+b110 6
+b110 ?
+b1100000 #
+b1100000 %
+b1100000 =
+#120000
